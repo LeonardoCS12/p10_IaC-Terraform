@@ -2,7 +2,7 @@
 variable "aws_region" {
   description = "Región de AWS. Debe coincidir con AWS_REGION del repositorio."
   type        = string
-  default     = "us-east-1"
+  default     = "us-east-2"
 }
 
 variable "project_name" {

@@ -10,7 +10,7 @@ TOKEN="$(curl -fsS -X PUT "http://169.254.169.254/latest/api/token" \
   -H "X-aws-ec2-metadata-token-ttl-seconds: 300" || true)"
 AWS_REGION="${AWS_REGION:-$(curl -fsS -H "X-aws-ec2-metadata-token: $TOKEN" \
   "http://169.254.169.254/latest/meta-data/placement/region" || true)}"
-AWS_REGION="${AWS_REGION:-us-east-1}"
+AWS_REGION="${AWS_REGION:-us-east-2}"
 export AWS_REGION
 
 APP_VERSION="$(cat VERSION)"

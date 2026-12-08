@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-AWS_REGION="${AWS_REGION:-us-east-1}"
+AWS_REGION="${AWS_REGION:-us-east-2}"
 export AWS_REGION
 
 APP_NAME="$(terraform -chdir="$ROOT_DIR/infra/main" output -raw codedeploy_app_name)"
